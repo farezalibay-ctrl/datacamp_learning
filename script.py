@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Read in the Netflix CSV as a DataFrame
-netflix_df = pd.read_csv(r"C:\Users\farez\Downloads\netflix_data.csv")
+netflix_df = pd.read_csv("netflix_data.csv")
 
 print(netflix_df.head(8))
 # 2. Vérifier les noms de colonnes disponibles (bon réflexe de debug)
@@ -65,3 +65,98 @@ print("Après filtre durée :", len(step4))
 
 short_movie_count = len(step4)
 print("Résultat final :", short_movie_count)
+
+
+# =====================================
+# DATASET EXPLORATION
+# =====================================
+
+print("\n========== DATASET OVERVIEW ==========")
+
+# Dataset size
+print("Total rows:", len(netflix_df))
+print("Total columns:", len(netflix_df.columns))
+
+# Movie and TV Show distribution
+print("\nContent distribution:")
+print(netflix_df["type"].value_counts())
+
+# Genre exploration
+print("\nAvailable genres:")
+print(netflix_movies["genre"].value_counts().head(15))
+
+# Release year
+print("\nRelease year range:")
+print(netflix_movies["release_year"].min())
+print(netflix_movies["release_year"].max())
+
+# Missing values
+print("\nMissing values:")
+print(netflix_movies[
+    ["genre", "duration", "release_year"]
+].isna().sum())
+
+# Descriptive statistics
+print("\nMovie duration statistics:")
+print(netflix_movies["duration"].describe())
+
+
+# =====================================
+# NETFLIX MOVIE DURATION - 1990
+# =====================================
+
+plt.figure(figsize=(10, 6))
+
+plt.hist(
+    netflix_1990_release["duration"].dropna(),
+    bins=8,
+    edgecolor="black",
+    alpha=0.8
+)
+
+plt.xlabel("Movie duration (minutes)")
+plt.ylabel("Number of movies")
+plt.title("Distribution of Netflix Movie Durations - 1990")
+
+plt.grid(axis="y", alpha=0.3)
+plt.tight_layout()
+
+# Save visualization
+plt.savefig(
+    "netflix_duration_1990.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+
+
+# =====================================
+# TOP 10 MOVIE GENRES
+# =====================================
+
+genre_counts = netflix_movies["genre"].value_counts().head(10)
+
+plt.figure(figsize=(10, 6))
+
+genre_counts.sort_values().plot(
+    kind="barh",
+    edgecolor="black"
+)
+
+plt.xlabel("Number of Movies")
+plt.ylabel("Genre")
+plt.title("Top 10 Most Represented Movie Genres on Netflix")
+
+plt.grid(axis="x", alpha=0.3)
+plt.tight_layout()
+
+# Save visualization
+plt.savefig(
+    "images/netflix_top_genres.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
