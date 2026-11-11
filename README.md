@@ -37,13 +37,13 @@ The dataset contains:
 
 A ranking of the 10 most represented genres among Netflix movies.
 
-![Top 10 Movie Genres](images/netflix_top_genres.png)
+![Top 10 Movie Genres](Images/netflix_top_genres.png)
 
 ### B. Movie Duration Distribution – 1990
 
 A histogram showing the distribution of movie durations among films released in 1990.
 
-![Netflix Movie Duration 1990](images/netflix_duration_1990.png)
+![Netflix Movie Duration 1990](Images/netflix_duration_1990.png)
 
 ### C. Short Action Movies – 1990s
 
