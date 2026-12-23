@@ -1,84 +1,13 @@
-# Netflix Data Analysis with Python
+# 📊 Portfolio Data Analysis – Projets Python
 
-## 1. Project Overview
+Bienvenue sur mon dépôt GitHub regroupant mes projets d'analyse de données réalisés avec Python (DataCamp).
 
-This project explores a Netflix dataset using Python to identify content patterns, analyze movie characteristics and create data visualizations.
+## 📁 Liste des Projets
 
-The objective is to apply practical data analysis techniques and transform raw data into meaningful insights.
+1. **[Analyse Exploratoire des Films Netflix (Années 1990)](./01_Netflix_Analysis)**  
+   *Outils : Python, Pandas, Matplotlib*  
+   Exploration d'un catalogue de 4 677 films, analyse des durées et des genres dominants.
 
-## 2. Business Questions
-
-This project addresses the following questions:
-
-- What are the most represented movie genres on Netflix?
-- How are movie durations distributed for films released in 1990?
-- How many short action movies were released during the 1990s?
-
-## 3. Tools & Technologies
-
-- **Python:** Data analysis and processing
-- **Pandas:** Data manipulation and filtering
-- **Matplotlib:** Data visualization
-
-## 4. Dataset Overview
-
-The dataset contains:
-
-| Metric | Value |
-|---|---:|
-| Total titles | 4,812 |
-| Movies | 4,677 |
-| TV Shows | 135 |
-| Variables | 11 |
-
-## 5. Analysis & Visualizations
-
-### A. Most Represented Movie Genres
-
-A ranking of the 10 most represented genres among Netflix movies.
-
-![Top 10 Movie Genres](images/netflix_top_genres.png)
-
-### B. Movie Duration Distribution – 1990
-
-A histogram showing the distribution of movie durations among films released in 1990.
-
-![Netflix Movie Duration 1990](images/netflix_duration_1990.png)
-
-### C. Short Action Movies – 1990s
-
-Applied successive filters to identify short action movies:
-
-| Filtering step | Number of movies |
-|---|---:|
-| All movies | 4,677 |
-| Movies released during the 1990s | 183 |
-| Action movies | 48 |
-| Movies under 90 minutes | 7 |
-
-## 6. Key Findings
-
-- Drama and Comedy are the most represented movie genres in the dataset.
-- 14 movies were released in 1990.
-- Only 7 movies meet the selected criteria for short action movies released between 1990 and 1999.
-
-## 7. Skills Developed
-
-- Data exploration and inspection
-- Data filtering with Pandas
-- Boolean indexing and conditional logic
-- Descriptive analysis
-- Data visualization with Matplotlib
-- Analytical reasoning
-
-## 8. Future Improvements
-
-- Analyze content distribution over time.
-- Explore geographical distribution of Netflix content.
-- Compare movie and TV show characteristics.
-- Develop more advanced visualizations.
-
----
-
-**Author:** Farez Alibay  
-**Project:** Python Data Analysis – Netflix
+2. **[Nom de ton prochain projet](./02_Nom_Du_Projet)** *(À venir)*  
+   *Outils : Python, Pandas...*  
+   Courte description de la problématique étudiée.
